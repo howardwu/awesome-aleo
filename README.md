@@ -276,7 +276,9 @@ The following is a curated list of applications powered by Aleo.
 - [Aleomail](https://www.aleomail.xyz/) – Private email on Aleo  
 - [Record Scanner](https://github.com/demox-labs/aleo-record-scanner) – Verify Aleo records  
 - [ZKGaming Kit](https://github.com/Kryha/zk-gaming-toolkit) – Pre-built ZK primitives  
-- [Obscura](https://obscura.build/) – Privacy-focused project  
+- [Obscura](https://obscura.build/) – Privacy-focused project
+- [Chartscout](https://chartscout.io/) – Real-Time Detection. Scans 1,000+ pairs across 4 exchanges 24/7. Detects patterns instantly and alerts you in under 20 seconds. 
+
 
 ### Oracles
 
