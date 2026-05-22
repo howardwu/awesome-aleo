@@ -130,6 +130,8 @@ If you'd like to contribute, please read [this](./CONTRIBUTING.md).
 - [Vanguard for Aleo](https://github.com/Veridise/vanguard-aleo) - Static analyzer for Leo/Aleo programs
   - [aleo2json](https://github.com/Veridise/aleo2json) - Compiler for Aleo -> JSON
   - [aleo2llvm](https://github.com/Veridise-Partnerships/aleo2llvm) - Compiler for Aleo -> LLVM
+- [zk-pipeline-doctor](https://github.com/Battam1111/zk-pipeline-doctor) - Multi-language CI audit CLI; detects Leo/Aleo projects (via `leo.toml`) and runs six health detectors (language conventions, tests, CI, docs, security, reproducibility) with prioritized fix lists. Also supports Compact, Noir, Cairo, and Risc0. MIT
+- [zk-doctor-action](https://github.com/Battam1111/zk-doctor-action) - GitHub Action wrapping `zk-pipeline-doctor` (v1.0.0 marketplace release) for drop-in CI on any Aleo project; optional threshold gating and PR-comment mode. MIT
 
 ## Applications
 
