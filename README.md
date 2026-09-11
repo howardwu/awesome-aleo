@@ -295,7 +295,7 @@ The following is a curated list of applications powered by Aleo.
 - [Fox Wallet](https://foxwallet.com/) – Multi-chain extension & mobile wallet.
 - [Puzzle Wallet](https://puzzle.online/wallet) – A mobile and extension wallet with Aleo Account Abstraction to explore Aleo, play zkGames & earn rewards
 - [Soter Wallet](https://sotertech.io/) – Digital crypto wallet for Aleo blockchain 
-- [Shield](https://shield.app) – The official wallet of Aleo, keeping sender, receiver, and amounts private, with support for the USDCx and USAD private stablecoins
+- [Shield](https://shield.app) – A privacy-first, multi-asset wallet keeping sender, receiver, and amounts private, with support for the USDCx and USAD private stablecoins
 
 ### Wallet SDKs & More
 - [Aleo Faucet](https://faucet.aleo.org) - The official Aleo Testnet Faucet
